@@ -5,6 +5,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Currently%20learning-Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="learning rust" />
+  <img src="https://img.shields.io/badge/Currently%20learning-Cyber%20Security-1F6FEB?style=for-the-badge&logo=hackthebox&logoColor=white" alt="learning cyber security" />
   <img src="https://img.shields.io/badge/Status-Building%20in%20public-B6FF3B?style=for-the-badge" alt="status" />
 </p>
 
@@ -12,6 +13,7 @@
 
 - 🛠️ I build practical tools for myself, then polish them into real projects.
 - 🦀 **Learning Rust right now**: ownership, borrowing, and writing small CLI tools.
+- 🛡️ **Learning cybersecurity** (blue team first): networking, Linux, detection, and secure coding.
 - 🤖 Heavy Claude user: I build and ship projects with Claude as my daily pair programmer.
 - 🏋️ Lately: a personal fitness app with an AI coach (see below).
 - 📫 Reach me via GitHub issues or the contact links at the bottom.
@@ -39,6 +41,7 @@
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux_(learning)-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
@@ -47,6 +50,20 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 -->
+
+## 🔭 Currently learning
+
+| Topic | What I am doing | Progress |
+|---|---|---|
+| 🦀 **Rust** | Building small CLI tools with only the standard library | ![](https://img.shields.io/badge/-in%20progress-DEA584?style=flat-square) |
+| 🛡️ **Cybersecurity** | Networking and Linux fundamentals, then TryHackMe, OverTheWire and PortSwigger labs | ![](https://img.shields.io/badge/-just%20started-1F6FEB?style=flat-square) |
+
+**Learning projects**
+
+- 🛡️ [**guardkit**](https://github.com/Bahut/guardkit): defensive security toolkit in Rust (SHA-256 from scratch, file integrity monitor, SSH brute-force detector, password checker)
+- 🏋️ [**liftkit**](https://github.com/Bahut/liftkit): zero-dependency Rust CLI for lifters
+
+> I only practise on my own machines and on legal training platforms.
 
 ## 🚀 Featured project
 

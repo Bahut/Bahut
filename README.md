@@ -1,93 +1,150 @@
-<!-- Banner -->
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hi%2C%20I'm%20Bahut&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20things%20that%20make%20my%20life%20easier&descAlignY=60&descSize=16" alt="banner" />
-</h1>
+<h1 align="center">Bahut</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Currently%20learning-Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="learning rust" />
-  <img src="https://img.shields.io/badge/Currently%20learning-Cyber%20Security-1F6FEB?style=for-the-badge&logo=hackthebox&logoColor=white" alt="learning cyber security" />
-  <img src="https://img.shields.io/badge/Status-Building%20in%20public-B6FF3B?style=for-the-badge" alt="status" />
-</p>
-
-## 👋 About me
-
-- 🛠️ I build practical tools for myself, then polish them into real projects.
-- 🦀 **Learning Rust right now**: ownership, borrowing, and writing small CLI tools.
-- 🛡️ **Learning cybersecurity** (blue team first): networking, Linux, detection, and secure coding.
-- 🤖 Heavy Claude user: I build and ship projects with Claude as my daily pair programmer.
-- 🏋️ Lately: a personal fitness app with an AI coach (see below).
-- 📫 Reach me via GitHub issues or the contact links at the bottom.
-
-## 🧰 Tech stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust_(learning)-000000?style=for-the-badge&logo=rust&logoColor=white)
-
-**Frameworks and runtime**
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Cloud, AI and tools**
-
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_(learning)-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-<!-- Tambahin skill lain di sini, contoh:
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
--->
-
-## 🔭 Currently learning
-
-| Topic | What I am doing | Progress |
-|---|---|---|
-| 🦀 **Rust** | Building small CLI tools with only the standard library | ![](https://img.shields.io/badge/-in%20progress-DEA584?style=flat-square) |
-| 🛡️ **Cybersecurity** | Networking and Linux fundamentals, then TryHackMe, OverTheWire and PortSwigger labs | ![](https://img.shields.io/badge/-just%20started-1F6FEB?style=flat-square) |
-
-**Learning projects**
-
-- 🛡️ [**guardkit**](https://github.com/Bahut/guardkit): defensive security toolkit in Rust (SHA-256 from scratch, file integrity monitor, SSH brute-force detector, password checker)
-- 🏋️ [**liftkit**](https://github.com/Bahut/liftkit): zero-dependency Rust CLI for lifters
-
-> I only practise on my own machines and on legal training platforms.
-
-## 🚀 Featured project
-
-### 🏋️ FitApp: personal fitness app with an AI coach
-
-An Android app that combines workout planning, calorie counting from food photos, and an LLM coach that edits my training schedule on request.
-
-- 📸 **Food photo to calories, macros and sugar** with Gemini vision
-- 🤖 **AI coach** that can swap training days, lighten a session, or replace an exercise (with confirmation)
-- 🏃 **GPS activity tracking**, weekly progress, body weight and body-fat estimate
-- 📅 **Gym plan** with exercise how-to, sets, reps and weights; rest days filled with a 10k step goal
-- ☁️ **Serverless backend** on Cloudflare Workers, so it runs without my laptop
-
-`React Native` · `Expo` · `Cloudflare Workers` · `Gemini API`
-
-👉 [github.com/Bahut/fitapp](https://github.com/Bahut/fitapp)
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bahut&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bahut&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="top languages" />
+  <strong>Software Engineering student</strong><br>
+  Cybersecurity · Systems Engineering · Linux · Rust
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="footer" />
+  I build defensive security tools, and I'm learning how to test them properly.
 </p>
+
+<p align="center">
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#current-focus">Focus</a> ·
+  <a href="#technologies-and-tools">Stack</a> ·
+  <a href="#github-statistics">Stats</a> ·
+  <a href="#contact">Contact</a>
+</p>
+
+---
+
+## About me
+
+I'm a software engineering student interested in defensive security and systems programming on Linux. I usually build practical tools for my own machines first, then polish the useful ones into real projects.
+
+- **Blue team first.** Detection, hardening, integrity monitoring and secure coding. Offensive research comes later, and only in controlled settings.
+- **Rust and Linux.** Ownership, borrowing, small CLI tools, then larger systems software.
+- **AI-assisted workflow.** I use AI assistants, mostly Claude, as a daily pair programmer.
+- **Ethics.** I only practise on my own machines and on legal training platforms.
+
+## Current focus
+
+| Area | What I'm doing |
+|---|---|
+| **Rust** | Building small CLI tools with only the standard library, and a larger desktop security suite (SENTINEL). |
+| **Linux and defensive security** | Networking and Linux fundamentals, then TryHackMe, OverTheWire and PortSwigger labs. Detection, integrity monitoring and configuration auditing in practice. |
+| **Security research** | Planning SPECTER, a framework for reproducible validation inside authorized lab environments. |
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Bahut/sentinel-endpoint">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/sentinel-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/sentinel-light.svg">
+          <img src="assets/sentinel-light.svg" alt="SENTINEL — Linux Endpoint Security and System Diagnostics. Defense, detection, monitoring. v0.6.0, released." width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/specter-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="assets/specter-light.svg">
+        <img src="assets/specter-light.svg" alt="SPECTER — Independent Security Validation Framework. Research, simulation, validation. Planning, target v0.1.0 Genesis." width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+### SENTINEL — Linux Endpoint Security & System Diagnostics
+
+[`Bahut/sentinel-endpoint`](https://github.com/Bahut/sentinel-endpoint) · **v0.6.0** · Released, under active development · Focus: defensive security / blue team
+
+A lightweight, local-first endpoint security, privacy monitoring, and system diagnostics suite for Linux.
+
+**Capabilities**
+
+- Real-time filesystem monitoring
+- Antivirus integration (ClamAV, YARA)
+- Secure quarantine and restoration
+- System integrity monitoring
+- Privacy and network monitoring
+- Security configuration auditing
+- Hardware diagnostics
+- Native desktop dashboard
+
+**Engineering notes**
+
+- 67 passing Rust unit tests
+- About 0.71% average collector CPU and about 6 MiB of collector memory in local benchmarks (one machine, small sample)
+- 10 desktop GUI pages
+- GitHub Actions CI workflow
+- MIT License
+
+SENTINEL is a detection and triage tool. It does not guarantee protection, and its limitations are documented in the repository.
+
+`Rust` `Tauri` `React` `TypeScript` `Linux` `ClamAV` `YARA`
+
+### SPECTER — Independent Security Validation Framework
+
+Target milestone: **v0.1.0 — Genesis** · Status: planning, upcoming project · Focus: authorized security research and controlled adversary simulation
+
+An independent security validation framework focused on reproducible, evidence-based testing within explicitly authorized laboratory environments.
+
+**Planned capabilities**
+
+- Controlled security validation scenarios
+- Scope and authorization enforcement
+- File integrity verification
+- Defensive control validation
+- Safe test fixture management
+- Evidence-based security reporting
+
+SPECTER is still in the planning stage: there is no code, repository or release yet. It is intended for authorized laboratory use only.
+
+`Rust` `Linux` *(planned)*
+
+SENTINEL covers defense, detection and monitoring. SPECTER is meant to cover research, simulation and validation, so the two can check each other's assumptions.
+
+## Other projects
+
+| Project | Description |
+|---|---|
+| [**FitApp**](https://github.com/Bahut/fitapp) | Personal Android fitness app with an AI coach. Food photos become calories, macros and sugar through Gemini vision; the coach can swap training days, lighten a session or replace an exercise (with confirmation). Includes GPS activity tracking, weekly progress, body weight and body-fat estimate, and a gym plan with exercise how-tos, sets, reps and weights, with a 10k step goal on rest days. Serverless backend on Cloudflare Workers, so it runs without my laptop. `React Native` `Expo` `Cloudflare Workers` `Gemini API` |
+| [**guardkit**](https://github.com/Bahut/guardkit) | Defensive security toolkit in Rust: SHA-256 from scratch, file integrity monitor, SSH brute-force detector and password checker. |
+| [**liftkit**](https://github.com/Bahut/liftkit) | Zero-dependency Rust CLI for lifters. |
+
+## Technologies and tools
+
+| | |
+|---|---|
+| **Languages** | `Rust` (learning) · `Python` · `Java` · `C++` · `JavaScript` · `TypeScript` · `PowerShell` |
+| **Frameworks and runtime** | `React` · `React Native` · `Expo` · `Node.js` · `Tauri` |
+| **Security and systems** | `Linux` (learning) · `ClamAV` · `YARA` |
+| **Cloud, AI and tooling** | `Cloudflare Workers` · `Claude` · `Google Gemini` · `Git` · `GitHub` · `GitHub Actions` · `Windows` · `Android` |
+
+<!-- To add a skill, put it in the matching row above. -->
+
+## GitHub statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Bahut&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Bahut&show_icons=true&theme=default&hide_border=true&bg_color=ffffff">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bahut&show_icons=true&theme=default&hide_border=true&bg_color=ffffff" alt="GitHub stats for Bahut">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bahut&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bahut&layout=compact&theme=default&hide_border=true&bg_color=ffffff">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bahut&layout=compact&theme=default&hide_border=true&bg_color=ffffff" alt="Most used languages for Bahut">
+  </picture>
+</p>
+
+## Contact
+
+Reach me through GitHub: open an issue on any of my repositories or message me from this profile.
+
+<!-- Add contact links here (email, LinkedIn, website) when you want them shown. -->

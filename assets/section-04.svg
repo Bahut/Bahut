@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 52" role="img" aria-labelledby="t d">
+  <title id="t">Section 04 of 04</title>
+  <desc id="d">Decorative section divider.</desc>
+  <rect width="1000" height="52" fill="#090909"/>
+  <rect x="0" y="0" width="120" height="52" fill="#9B111E"/>
+  <text x="60" y="40" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="700" fill="#EAE6DF">04</text>
+  <rect x="120" y="24" width="880" height="4" fill="#9B111E"/>
+  <rect x="120" y="24" width="90" height="4" fill="#D72638"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="t d">
+  <title id="t">MAGI. Three perspectives. One answer. Experimental, v0.4.0a1.</title>
+  <desc id="d">Black project card with the project name in bone-white serif and a red status label.</desc>
+  <rect width="1000" height="300" fill="#090909"/>
+  <rect x="0" y="0" width="10" height="300" fill="#D72638"/>
+  <text x="38" y="150" font-family="Didot,'Bodoni 72','Playfair Display','Noto Serif','DejaVu Serif',Georgia,'Times New Roman',serif" font-size="140" font-weight="900" fill="#EAE6DF" textLength="400" lengthAdjust="spacingAndGlyphs">MAGI</text>
+  <text x="480" y="82" font-family="'Helvetica Neue',Helvetica,Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="700" fill="#EAE6DF" textLength="464" lengthAdjust="spacingAndGlyphs">THREE PERSPECTIVES.</text>
+  <text x="480" y="134" font-family="'Helvetica Neue',Helvetica,Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="700" fill="#EAE6DF" textLength="286" lengthAdjust="spacingAndGlyphs">ONE ANSWER.</text>
+  <rect x="38" y="190" width="541" height="70" fill="#9B111E"/>
+  <text x="58" y="238" font-family="'Helvetica Neue',Helvetica,Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="700" fill="#EAE6DF" textLength="501" lengthAdjust="spacingAndGlyphs">EXPERIMENTAL · v0.4.0a1</text>
+</svg>

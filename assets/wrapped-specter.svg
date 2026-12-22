@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">SPECTER. Security research framework. v0.1.0, in planning.</title>
+  <desc id="d">Violet project card with dashed lime circles as an accent.</desc>
+  <rect width="1000" height="340" fill="#6236FF"/>
+  <circle cx="900" cy="170" r="84" fill="none" stroke="#D4FF3F" stroke-width="14" stroke-dasharray="22 18"/>
+  <circle cx="900" cy="170" r="48" fill="none" stroke="#D4FF3F" stroke-width="14" stroke-dasharray="14 14"/>
+  <circle cx="900" cy="170" r="12" fill="#D4FF3F"/>
+  <text x="44" y="125" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="110" font-weight="900" fill="#FFF4DD" textLength="520" lengthAdjust="spacingAndGlyphs">SPECTER</text>
+  <text x="44" y="190" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#FFF4DD" textLength="717" lengthAdjust="spacingAndGlyphs">SECURITY RESEARCH FRAMEWORK</text>
+  <rect x="40" y="262" width="455" height="58" rx="29" fill="#D4FF3F"/>
+  <text x="64" y="303" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#17131F" textLength="407" lengthAdjust="spacingAndGlyphs">v0.1.0 · IN PLANNING</text>
+</svg>

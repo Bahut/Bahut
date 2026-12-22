@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">liftkit. Zero-dependency Rust CLI for lifters. Learning project.</title>
+  <desc id="d">Cream project card with an ink outline and a barbell in pink and tangerine as an accent.</desc>
+  <rect width="1000" height="340" fill="#FFF4DD"/>
+  <rect x="5" y="5" width="990" height="330" fill="none" stroke="#17131F" stroke-width="10"/>
+  <rect x="740" y="150" width="230" height="26" fill="#17131F"/>
+  <rect x="758" y="82" width="32" height="162" fill="#FF5DA2"/>
+  <rect x="796" y="106" width="26" height="114" fill="#FF8A3D"/>
+  <rect x="898" y="106" width="26" height="114" fill="#FF8A3D"/>
+  <rect x="930" y="82" width="32" height="162" fill="#FF5DA2"/>
+  <text x="44" y="130" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="120" font-weight="900" fill="#17131F" textLength="447" lengthAdjust="spacingAndGlyphs">LIFTKIT</text>
+  <text x="44" y="190" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#17131F" textLength="597" lengthAdjust="spacingAndGlyphs">ZERO-DEPENDENCY RUST CLI</text>
+  <rect x="40" y="262" width="601" height="58" rx="29" fill="#17131F"/>
+  <text x="64" y="303" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#FFF4DD" textLength="553" lengthAdjust="spacingAndGlyphs">RUST · LEARNING PROJECT</text>
+</svg>

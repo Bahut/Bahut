@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" role="img" aria-labelledby="t d">
+  <title id="t">Hey, I'm Bahut. Building things. Figuring things out. Rust, security, applied AI.</title>
+  <desc id="d">Violet poster-style header with a lime circle, a pink star and a checkerboard accent.</desc>
+  <rect width="1000" height="540" fill="#6236FF"/>
+  <circle cx="850" cy="170" r="200" fill="#D4FF3F"/>
+  <polygon points="790.0,260.0 808.4,315.7 860.7,289.3 834.3,341.6 890.0,360.0 834.3,378.4 860.7,430.7 808.4,404.3 790.0,460.0 771.6,404.3 719.3,430.7 745.7,378.4 690.0,360.0 745.7,341.6 719.3,289.3 771.6,315.7" fill="#FF5DA2"/>
+  <rect x="840" y="440" width="40" height="40" fill="#FFF4DD"/>
+  <rect x="880" y="440" width="40" height="40" fill="#17131F"/>
+  <rect x="920" y="440" width="40" height="40" fill="#FFF4DD"/>
+  <rect x="960" y="440" width="40" height="40" fill="#17131F"/>
+  <rect x="840" y="480" width="40" height="40" fill="#17131F"/>
+  <rect x="880" y="480" width="40" height="40" fill="#FFF4DD"/>
+  <rect x="920" y="480" width="40" height="40" fill="#17131F"/>
+  <rect x="960" y="480" width="40" height="40" fill="#FFF4DD"/>
+  <text x="44" y="118" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="64" font-weight="900" fill="#FFF4DD" textLength="246" lengthAdjust="spacingAndGlyphs">HEY, I'M</text>
+  <g transform="rotate(-3 40 270)">
+  <text x="40" y="270" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="150" font-weight="900" fill="#FFF4DD" textLength="550" lengthAdjust="spacingAndGlyphs">BAHUT<tspan fill="#D4FF3F">.</tspan></text>
+  </g>
+  <text x="44" y="372" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="52" font-weight="900" fill="#FFF4DD" textLength="477" lengthAdjust="spacingAndGlyphs">BUILDING THINGS.</text>
+  <text x="44" y="434" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="52" font-weight="900" fill="#D4FF3F" textLength="598" lengthAdjust="spacingAndGlyphs">FIGURING THINGS OUT.</text>
+  <rect x="40" y="466" width="647" height="58" rx="29" fill="#D4FF3F"/>
+  <text x="64" y="507" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#17131F" textLength="599" lengthAdjust="spacingAndGlyphs">RUST / SECURITY / APPLIED AI</text>
+</svg>

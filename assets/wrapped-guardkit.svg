@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">guardkit. Defensive security toolkit in Rust. Learning project.</title>
+  <desc id="d">Lime project card with a violet shield as an accent.</desc>
+  <rect width="1000" height="340" fill="#D4FF3F"/>
+  <path d="M860,36 L962,76 L962,176 Q962,252 860,304 Q758,252 758,176 L758,76 Z" fill="#6236FF"/>
+  <circle cx="860" cy="150" r="30" fill="#D4FF3F"/>
+  <rect x="848" y="160" width="24" height="64" rx="6" fill="#D4FF3F"/>
+  <text x="44" y="125" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="110" font-weight="900" fill="#17131F" textLength="581" lengthAdjust="spacingAndGlyphs">GUARDKIT</text>
+  <text x="44" y="190" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#17131F" textLength="625" lengthAdjust="spacingAndGlyphs">DEFENSIVE SECURITY TOOLKIT</text>
+  <rect x="40" y="262" width="601" height="58" rx="29" fill="#6236FF"/>
+  <text x="64" y="303" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#FFF4DD" textLength="553" lengthAdjust="spacingAndGlyphs">RUST · LEARNING PROJECT</text>
+</svg>

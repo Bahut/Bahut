@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">MAGI. Three perspectives. One answer. Experimental, v0.4.0a1.</title>
+  <desc id="d">Cobalt project card with three overlapping circles as an accent.</desc>
+  <rect width="1000" height="340" fill="#2855FF"/>
+  <circle cx="800" cy="120" r="100" fill="#FF5DA2"/>
+  <circle cx="885" cy="195" r="100" fill="#D4FF3F"/>
+  <circle cx="800" cy="250" r="70" fill="none" stroke="#FFF4DD" stroke-width="14"/>
+  <text x="44" y="125" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="130" font-weight="900" fill="#FFF4DD" textLength="339" lengthAdjust="spacingAndGlyphs">MAGI</text>
+  <text x="44" y="186" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="42" font-weight="900" fill="#FFF4DD" textLength="488" lengthAdjust="spacingAndGlyphs">THREE PERSPECTIVES.</text>
+  <text x="44" y="234" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="42" font-weight="900" fill="#D4FF3F" textLength="299" lengthAdjust="spacingAndGlyphs">ONE ANSWER.</text>
+  <rect x="40" y="262" width="549" height="58" rx="29" fill="#FF5DA2"/>
+  <text x="64" y="303" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#17131F" textLength="501" lengthAdjust="spacingAndGlyphs">EXPERIMENTAL · v0.4.0a1</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" role="img" aria-labelledby="t d">
+  <title id="t">Currently into: Rust, cybersecurity, applied AI.</title>
+  <desc id="d">Lime card with a violet circle and a pink star as accents.</desc>
+  <rect width="1000" height="450" fill="#D4FF3F"/>
+  <circle cx="870" cy="140" r="150" fill="#6236FF"/>
+  <polygon points="840.0,275.0 854.5,319.9 896.6,298.4 875.1,340.5 920.0,355.0 875.1,369.5 896.6,411.6 854.5,390.1 840.0,435.0 825.5,390.1 783.4,411.6 804.9,369.5 760.0,355.0 804.9,340.5 783.4,298.4 825.5,319.9" fill="#FF5DA2"/>
+  <rect x="40" y="36" width="396" height="56" rx="28" fill="#6236FF"/>
+  <text x="64" y="76" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#FFF4DD" textLength="348" lengthAdjust="spacingAndGlyphs">CURRENTLY INTO</text>
+  <text x="40" y="200" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="110" font-weight="900" fill="#17131F" textLength="318" lengthAdjust="spacingAndGlyphs">RUST.</text>
+  <text x="40" y="302" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="78" font-weight="900" fill="#6236FF" textLength="680" lengthAdjust="spacingAndGlyphs">CYBERSECURITY.</text>
+  <text x="40" y="420" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="100" font-weight="900" fill="#17131F" textLength="585" lengthAdjust="spacingAndGlyphs">APPLIED AI.</text>
+</svg>

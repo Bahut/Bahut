@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+  <title id="t">SENTINEL. Endpoint security suite. v0.6.0, active development, MIT license.</title>
+  <desc id="d">Tangerine project card with concentric violet rings as an accent.</desc>
+  <rect width="1000" height="340" fill="#FF8A3D"/>
+  <circle cx="850" cy="165" r="130" fill="none" stroke="#6236FF" stroke-width="16"/>
+  <circle cx="850" cy="165" r="86" fill="none" stroke="#6236FF" stroke-width="16"/>
+  <circle cx="850" cy="165" r="42" fill="none" stroke="#6236FF" stroke-width="16"/>
+  <line x1="850" y1="165" x2="955" y2="60" stroke="#17131F" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="850" cy="165" r="14" fill="#17131F"/>
+  <text x="44" y="125" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="110" font-weight="900" fill="#17131F" textLength="544" lengthAdjust="spacingAndGlyphs">SENTINEL</text>
+  <text x="44" y="190" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#17131F" textLength="548" lengthAdjust="spacingAndGlyphs">ENDPOINT SECURITY SUITE</text>
+  <rect x="40" y="262" width="444" height="58" rx="29" fill="#6236FF"/>
+  <text x="64" y="303" font-family="'Arial Black','Helvetica Neue',Arial,'Noto Sans','DejaVu Sans',sans-serif" font-size="40" font-weight="900" fill="#FFF4DD" textLength="396" lengthAdjust="spacingAndGlyphs">v0.6.0 · ACTIVE · MIT</text>
+</svg>

@@ -93,6 +93,16 @@ A Linux endpoint security, privacy monitoring and system diagnostics suite that 
 
 👉 [github.com/Bahut/sentinel-endpoint](https://github.com/Bahut/sentinel-endpoint)
 
+### 🧠 MAGI: Three Perspectives. One Answer.
+
+**v0.4.0a1** · Experimental
+
+An experimental local multi-agent deliberation system inspired by Evangelion. SHINJI, ASUKA, and REI examine a question from different perspectives before producing a unified answer.
+
+`Python` · `Ollama` · `SQLite` · `Web UI`
+
+👉 [github.com/Bahut/MAGI](https://github.com/Bahut/MAGI)
+
 ### 👻 SPECTER: security research and validation framework
 
 **v0.1.0 — Genesis** · In planning
